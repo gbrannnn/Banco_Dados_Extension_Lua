@@ -1,0 +1,8 @@
+[package]
+name = "Banco_Dados_plusLua"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+#--Lua
+mlua = { version = "0.10", features= ["lua54", "vendored", "async", "send"]}
